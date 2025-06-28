@@ -20,10 +20,12 @@ jobs:
             os: ubuntu-latest
           - python-version: "3.11"
             os: ubuntu-latest
-          - python-version: "3.12-dev"
+          - python-version: "3.12"
             os: ubuntu-latest
-            neovim-version: nightly
-            PYNVIM_MASTER: true
+          - python-version: "3.13"
+            os: ubuntu-latest
+          # neovim-version: nightly
+          # PYNVIM_MASTER: true
 
     steps:
       - uses: actions/checkout@v2
